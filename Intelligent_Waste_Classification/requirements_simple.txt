@@ -1,0 +1,35 @@
+# 智能垃圾分类系统 - 简化依赖
+# 适用于模型训练和推理
+
+# 核心深度学习框架
+torch>=2.0.0
+torchvision>=0.15.0
+
+# 数据处理 (兼容性修复)
+numpy>=1.24.0,<2.0.0
+pandas>=2.0.0
+
+# 图像处理
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# 可视化
+matplotlib>=3.7.0
+
+# 进度条
+tqdm>=4.65.0
+
+# 硬件通信
+pyserial>=3.5
+
+# GUI (Tkinter替代PyQt5)
+# tkinter 通常已包含在Python中
+
+# 训练增强 (可选)
+albumentations>=1.3.0
+
+# 训练监控 (可选)
+tensorboard>=2.13.0
+
+# 额外工具
+psutil>=5.9.0 
